@@ -599,6 +599,14 @@
     "description": "An open-source project designed to optimize and scale large language model serving on Kubernetes and OpenShift clusters."
   },
   {
+    "name": "Medik8s",
+    "href": "https://www.medik8s.io/",
+    "category": "Cloud-Native Orchestration & Containers",
+    "featured": false,
+    "logo": "medik8s-logo.png",
+    "description": "A set of Kubernetes operators for automatic node health checking, remediation, and high availability for singleton workloads."
+  },
+  {
     "name": "Metal3",
     "href": "https://metal3.io/",
     "category": "Cloud-Native Orchestration & Containers",
