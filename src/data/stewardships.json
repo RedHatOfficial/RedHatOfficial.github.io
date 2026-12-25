@@ -305,7 +305,7 @@
   },
   {
     "name": "Transaction Processing Performance Council (TPPC)",
-    "href": "http://www.tpc.org/",
+    "href": "https://www.tpc.org/",
     "logo": "tpc.png"
   },
   { "name": "UEFI", "href": "https://uefi.org/", "logo": "uefi.svg" }
